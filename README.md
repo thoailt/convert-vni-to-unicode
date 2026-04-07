@@ -30,7 +30,7 @@ Lưu ý:
 ### 1. Chuyển một file
 
 ```bash
-python tools/convert_vni_pptx.py "03_TimKiem_SapXep.pptx"
+python convert_vni_pptx.py "Template.pptx"
 ```
 
 Sau khi chạy xong, script sẽ tạo file mới:
@@ -42,7 +42,7 @@ Sau khi chạy xong, script sẽ tạo file mới:
 ### 2. Ghi đè lên file gốc
 
 ```bash
-python tools/convert_vni_pptx.py "03_TimKiem_SapXep.pptx" --overwrite
+python convert_vni_pptx.py "Template.pptx" --overwrite
 ```
 
 Nên backup trước khi dùng cách này.
@@ -50,7 +50,7 @@ Nên backup trước khi dùng cách này.
 ### 3. Chuyển cả thư mục
 
 ```bash
-python tools/convert_vni_pptx.py "."
+python convert_vni_pptx.py "."
 ```
 
 Script sẽ tìm tất cả file `.pptx` bên trong thư mục hiện tại và thư mục con.
